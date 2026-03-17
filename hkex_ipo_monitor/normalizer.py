@@ -68,7 +68,11 @@ def normalize_entry(
 ) -> ListingEntry:
     company_name = str(raw_item.get("a", "")).strip()
     source_id = str(raw_item.get("id") or raw_item.get("st") or company_name)
-    identity_key = build_identity_key(source.market, company_name)
+    identity_key = build_identity_key(
+        source.market,
+        company_name,
+        source_id=source_id,
+    )
 
     latest_posting_date = parse_date(raw_item.get("d") or raw_item.get("rd"))
     documents = extract_documents(raw_item.get("ls", []), "Current")

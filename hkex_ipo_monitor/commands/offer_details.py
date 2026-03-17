@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import sys
 
 from ..offer_details import (
     OfferDetailsError,
@@ -48,15 +49,32 @@ def run(args, *, client, store) -> int:
         print("No matching prospectus entries found.")
         return 1
 
-    try:
-        details = [extract_offer_details_from_entry(entry) for entry in entries]
-    except OfferDetailsError as exc:
-        print(str(exc))
+    details = []
+    failures = []
+    for entry in entries:
+        try:
+            details.append(extract_offer_details_from_entry(entry))
+        except OfferDetailsError as exc:
+            failures.append(f"{entry.company_name}: {exc}")
+
+    if not details:
+        for item in failures:
+            print(item, file=sys.stderr)
         return 2
 
     if args.json:
         print(json.dumps([item.to_dict() for item in details], ensure_ascii=False, indent=2))
-        return 0
+    else:
+        print(offer_details_to_markdown(details))
 
-    print(offer_details_to_markdown(details))
+    if failures:
+        print(
+            f"Failed to extract {len(failures)} prospectus entr"
+            f"{'y' if len(failures) == 1 else 'ies'}:",
+            file=sys.stderr,
+        )
+        for item in failures:
+            print(f"- {item}", file=sys.stderr)
+        return 2
+
     return 0

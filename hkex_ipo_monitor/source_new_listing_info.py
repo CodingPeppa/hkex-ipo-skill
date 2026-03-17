@@ -12,7 +12,13 @@ from .config import (
     GEM_NEW_LISTING_INFO_URL,
     MAIN_NEW_LISTING_INFO_URL,
 )
-from .models import DocumentLink, ListingEntry, Snapshot, build_identity_key
+from .models import (
+    DocumentLink,
+    ListingEntry,
+    Snapshot,
+    build_identity_key,
+    normalize_company_key,
+)
 
 UPDATED_RE = re.compile(r'<div class="last-updated">Updated:\s*([^<]+)</div>', re.I)
 ROW_RE = re.compile(r"<tr>(.*?)</tr>", re.I | re.S)
@@ -125,13 +131,18 @@ def parse_new_listing_info_page(
         if not company_name or stage is None:
             continue
 
+        source_id_suffix = stock_code or normalize_company_key(company_name)
+        source_id = f"{source_name}:{source_id_suffix}"
         documents = announcement_links + prospectus_links + allotment_links
-        identity_key = build_identity_key(market, company_name)
-        source_id_suffix = stock_code or identity_key.rsplit(":", 1)[-1]
+        identity_key = build_identity_key(
+            market,
+            company_name,
+            source_id=source_id,
+        )
         entries.append(
             ListingEntry(
                 identity_key=identity_key,
-                source_id=f"{source_name}:{source_id_suffix}",
+                source_id=source_id,
                 company_name=company_name,
                 market=market,
                 stage=stage,

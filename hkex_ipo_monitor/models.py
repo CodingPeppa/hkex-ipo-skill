@@ -12,7 +12,15 @@ def normalize_company_key(company_name: str) -> str:
     return "".join(chunks)
 
 
-def build_identity_key(market: str, company_name: str) -> str:
+def build_identity_key(
+    market: str,
+    company_name: str,
+    *,
+    source_id: str | None = None,
+) -> str:
+    source_key = (source_id or "").strip().lower()
+    if source_key:
+        return f"{market}:{source_key}"
     return f"{market}:{normalize_company_key(company_name)}"
 
 
@@ -46,6 +54,13 @@ class ListingEntry:
     has_phip: bool = False
     documents: list[DocumentLink] = field(default_factory=list)
     previous_submissions: list[DocumentLink] = field(default_factory=list)
+
+    def comparison_key(self) -> str:
+        return build_identity_key(
+            self.market,
+            self.company_name,
+            source_id=self.source_id,
+        )
 
     def to_dict(self) -> dict[str, Any]:
         payload = asdict(self)
@@ -93,4 +108,4 @@ class Snapshot:
         )
 
     def index(self) -> dict[str, ListingEntry]:
-        return {entry.identity_key: entry for entry in self.entries}
+        return {entry.comparison_key(): entry for entry in self.entries}
