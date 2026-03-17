@@ -1,0 +1,165 @@
+{
+  "snapshot_id": "20260317T095122Z",
+  "captured_at": "2026-03-17T09:51:22.385396+00:00",
+  "source_updated_dates": {
+    "main_new_listing_information": "16 Mar 2026",
+    "gem_new_listing_information": "16 Jan 2026"
+  },
+  "entries": [
+    {
+      "identity_key": "mainboard:deltontechnologyguangzhouinc",
+      "source_id": "main_new_listing_information:1989",
+      "company_name": "Delton Technology (Guangzhou) Inc.",
+      "market": "mainboard",
+      "stage": "prospectus_published",
+      "latest_posting_date": "2026-03-12",
+      "source_updated_date": "16 Mar 2026",
+      "source_file": "main_new_listing_information",
+      "source_url": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en",
+      "stock_code": "1989",
+      "sponsor": null,
+      "status_code": null,
+      "warning_pdf_url": null,
+      "has_phip": false,
+      "documents": [
+        {
+          "label": "New Listing Announcement",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0312/2026031200001.pdf",
+          "published_date": "2026-03-12",
+          "kind": "new_listing_announcement"
+        },
+        {
+          "label": "Prospectus",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0312/2026031200003.pdf",
+          "published_date": "2026-03-12",
+          "kind": "prospectus"
+        }
+      ],
+      "previous_submissions": []
+    },
+    {
+      "identity_key": "mainboard:fscomlimited",
+      "source_id": "main_new_listing_information:3355",
+      "company_name": "FS.COM Limited",
+      "market": "mainboard",
+      "stage": "prospectus_published",
+      "latest_posting_date": "2026-03-13",
+      "source_updated_date": "16 Mar 2026",
+      "source_file": "main_new_listing_information",
+      "source_url": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en",
+      "stock_code": "3355",
+      "sponsor": null,
+      "status_code": null,
+      "warning_pdf_url": null,
+      "has_phip": false,
+      "documents": [
+        {
+          "label": "New Listing Announcement",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0313/2026031300003.pdf",
+          "published_date": "2026-03-13",
+          "kind": "new_listing_announcement"
+        },
+        {
+          "label": "Prospectus",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0313/2026031300015.pdf",
+          "published_date": "2026-03-13",
+          "kind": "prospectus"
+        }
+      ],
+      "previous_submissions": []
+    },
+    {
+      "identity_key": "mainboard:jiangsunewvisionautomotiveelectronicscoltd",
+      "source_id": "main_new_listing_information:2632",
+      "company_name": "Jiangsu New Vision Automotive Electronics Co., Ltd.",
+      "market": "mainboard",
+      "stage": "prospectus_published",
+      "latest_posting_date": "2026-03-16",
+      "source_updated_date": "16 Mar 2026",
+      "source_file": "main_new_listing_information",
+      "source_url": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en",
+      "stock_code": "2632",
+      "sponsor": null,
+      "status_code": null,
+      "warning_pdf_url": null,
+      "has_phip": false,
+      "documents": [
+        {
+          "label": "New Listing Announcement",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0316/2026031600003.pdf",
+          "published_date": "2026-03-16",
+          "kind": "new_listing_announcement"
+        },
+        {
+          "label": "Prospectus",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0316/2026031600011.pdf",
+          "published_date": "2026-03-16",
+          "kind": "prospectus"
+        }
+      ],
+      "previous_submissions": []
+    },
+    {
+      "identity_key": "mainboard:nsingtechnologiesinc",
+      "source_id": "main_new_listing_information:2701",
+      "company_name": "Nsing Technologies Inc.",
+      "market": "mainboard",
+      "stage": "prospectus_published",
+      "latest_posting_date": "2026-03-13",
+      "source_updated_date": "16 Mar 2026",
+      "source_file": "main_new_listing_information",
+      "source_url": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en",
+      "stock_code": "2701",
+      "sponsor": null,
+      "status_code": null,
+      "warning_pdf_url": null,
+      "has_phip": false,
+      "documents": [
+        {
+          "label": "New Listing Announcement",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0313/2026031300009.pdf",
+          "published_date": "2026-03-13",
+          "kind": "new_listing_announcement"
+        },
+        {
+          "label": "Prospectus",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0313/2026031300049.pdf",
+          "published_date": "2026-03-13",
+          "kind": "prospectus"
+        }
+      ],
+      "previous_submissions": []
+    },
+    {
+      "identity_key": "mainboard:zhejianggalaxistechnologygroupcoltd",
+      "source_id": "main_new_listing_information:2729",
+      "company_name": "Zhejiang Galaxis Technology Group Co., Ltd.",
+      "market": "mainboard",
+      "stage": "prospectus_published",
+      "latest_posting_date": "2026-03-16",
+      "source_updated_date": "16 Mar 2026",
+      "source_file": "main_new_listing_information",
+      "source_url": "https://www2.hkexnews.hk/New-Listings/New-Listing-Information/Main-Board?sc_lang=en",
+      "stock_code": "2729",
+      "sponsor": null,
+      "status_code": null,
+      "warning_pdf_url": null,
+      "has_phip": false,
+      "documents": [
+        {
+          "label": "New Listing Announcement",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0316/2026031600005.pdf",
+          "published_date": "2026-03-16",
+          "kind": "new_listing_announcement"
+        },
+        {
+          "label": "Prospectus",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0316/2026031600013.pdf",
+          "published_date": "2026-03-16",
+          "kind": "prospectus"
+        }
+      ],
+      "previous_submissions": []
+    }
+  ]
+}
