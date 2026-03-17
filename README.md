@@ -1,5 +1,7 @@
 # HKEX IPO Monitor Skill
 
+[English](./README.md) | [简体中文](./README.zh-CN.md)
+
 A small Python tool and skill scaffold for monitoring Hong Kong IPO pipeline
 changes from official HKEX JSON endpoints.
 
